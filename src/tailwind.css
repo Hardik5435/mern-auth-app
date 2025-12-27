@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =====================
+   GLOBAL BASE STYLES
+===================== */
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-800;
+  }
+}
+
+/* =====================
+   REUSABLE COMPONENTS
+===================== */
+@layer components {
+
+  /* Page center container */
+  .auth-container {
+    @apply min-h-screen flex items-center justify-center;
+  }
+
+  /* White card */
+  .auth-card {
+    @apply bg-white w-full max-w-md p-8 rounded-xl shadow-lg;
+  }
+
+  /* Title */
+  .auth-title {
+    @apply text-2xl font-bold text-center mb-6;
+  }
+
+  /* Input fields */
+  .auth-input {
+    @apply w-full px-4 py-2 mb-4 border border-gray-300 rounded-md
+           focus:outline-none focus:ring-2 focus:ring-blue-500;
+  }
+
+  /* Primary button */
+  .btn-primary {
+    @apply w-full bg-blue-600 text-white py-2 rounded-md
+           hover:bg-blue-700 transition;
+  }
+
+  /* Secondary button */
+  .btn-secondary {
+    @apply w-full bg-green-600 text-white py-2 rounded-md
+           hover:bg-green-700 transition;
+  }
+
+  /* Clickable link */
+  .auth-link {
+    @apply text-blue-600 cursor-pointer hover:underline;
+  }
+
+  /* Dashboard card */
+  .dashboard-card {
+    @apply max-w-xl mx-auto bg-white p-6 rounded-xl shadow;
+  }
+
+  /* Danger button */
+  .btn-danger {
+    @apply bg-red-500 text-white px-4 py-2 rounded
+           hover:bg-red-600 transition;
+  }
+}
